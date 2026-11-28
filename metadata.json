@@ -1,0 +1,8 @@
+{
+  "name": "CBT Informatika - SMP Kristen Aletheia Jember",
+  "description": "Sistem ujian online CBT mata pelajaran Informatika SMP Kristen Aletheia Jember dengan generator soal dan koreksi esai AI, monitoring real-time, deteksi kecurangan, serta ekspor laporan PDF dan spreadsheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
